@@ -38,9 +38,10 @@ name = "Akash" #string
 age = 10 #integer
 weight = 50.5 #float
 is_student = True #boolean
+x = None #none type
 
 #type will tell that what type of data is stored in the variable
-
+print(type(name))
 print(type(name))
 print(type(age))
 print(type(weight))
